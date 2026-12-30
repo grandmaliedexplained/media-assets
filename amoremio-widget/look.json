@@ -1,0 +1,8 @@
+{"level": 3, "use": "personal", "core": "Amoremio, and the time since 16 June 2026 as months, days, hours, minutes, seconds, with the seconds running live", "asked": "", "theme": true, "build": "trip",
+"things": ["heart", "pair of rings", "red thread", "rose petals", "wax seal on a letter", "locket"],
+"ideas": [
+{"name": "Filling heart", "body": "one big flat heart, deep rose ground, pale pink fill", "holds": "the heart fills from the bottom as the year together goes by; months and days beside it, live clock under", "detail": "no shine, no second heart, no script font", "own": true, "ground": "#8E1238, #FFD3DE, #FFFFFF, dark #5C0B25", "type": "rounded", "rows": "number over its unit, in even columns", "fit": 5, "calm": false},
+{"name": "Red thread", "body": "a thin red thread across a pale pink field with a knot for each month", "holds": "each knot is a month, the loose end is today", "detail": "no hands, no needle", "own": true, "ground": "#FFE9EE, #C4123F, #3A0A18, dark #2A0A13", "type": "default", "rows": "unit at the left, number at the right", "fit": 3, "calm": false},
+{"name": "Twelve petals", "body": "a flat rose of 12 petals round a center on deep green", "holds": "a petal opens for each month, the number of days in the middle", "detail": "no stem, no thorns, no leaves", "own": true, "ground": "#0F3D2E, #FF8FA8, #FFFFFF, dark #0A2A20", "type": "rounded", "rows": "numbers in a grid", "fit": 3, "calm": false},
+{"name": "Quiet card", "body": "white card, ink numbers, one red progress line", "holds": "the line is the share of the month gone by", "detail": "no picture at all", "own": false, "ground": "#FFFFFF, #1A1A1C, #C4123F, dark #161618", "type": "default", "rows": "number and unit on one baseline", "fit": 4, "calm": true}
+]}

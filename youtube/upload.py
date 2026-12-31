@@ -73,9 +73,10 @@ def existing(auth, playlist):
 
 def upload(auth, v, public_now):
     with tempfile.NamedTemporaryFile(suffix='.mp4') as f:
-        with urllib.request.urlopen(RAW + urllib.parse.quote(v['file']), timeout=300) as r:
-            while chunk := r.read(1 << 20):
-                f.write(chunk)
+        for name in v['file'] if isinstance(v['file'], list) else [v['file']]:  # a list = one video split in parts
+            with urllib.request.urlopen(RAW + urllib.parse.quote(name), timeout=300) as r:
+                while chunk := r.read(1 << 20):
+                    f.write(chunk)
         f.flush()
         size = os.path.getsize(f.name)
         status = {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False}
@@ -149,6 +150,7 @@ def main():
             else:
                 print(f'::error::{v["id"]} failed: {e}')
                 bad = 1
+                continue  # one broken video must not hold up the others
             break
         count += 1
         done[v['id']] = {'video': vid, 'at': v.get('at') or now.isoformat(timespec='seconds')}
@@ -178,6 +180,21 @@ def main():
         print(f'{v["id"]} moved from {d["at"]} to {v["at"]}')
         d['at'] = v['at']
         save(done, f'YouTube: moved {v["id"]}')
+    for v in queue:
+        d = done.get(v['id'])
+        if not d or not v.get('thumb') or d.get('thumb') or d.get('thumb_tries', 0) >= 5:
+            continue
+        try:
+            with urllib.request.urlopen(RAW + urllib.parse.quote(v['thumb']), timeout=60) as r:
+                img = r.read()
+            call(f'{API}/upload/youtube/v3/thumbnails/set?videoId={d["video"]}&uploadType=media', 'POST', img,
+                 {**auth, 'Content-Type': 'image/jpeg'})
+            d['thumb'] = v['thumb']
+            print(v['id'], 'thumbnail set')
+        except (Stop, OSError) as e:
+            d['thumb_tries'] = d.get('thumb_tries', 0) + 1
+            print(f'::warning::{v["id"]} thumbnail failed: {e}')
+        save(done, f'YouTube: thumbnail for {v["id"]}')
     text = {v['id']: v.get('comment') for v in queue}
     for k, d in done.items():
         if 'comment' in d or not text.get(k) or datetime.fromisoformat(d['at']) > datetime.now(timezone.utc) or d.get('tries', 0) >= 3:

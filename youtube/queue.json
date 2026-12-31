@@ -162,6 +162,31 @@
   "comment": "Window or aisle? Wrong answers will be judged by Grandma. 🩴 Look up: de Havilland Comet, 1954."
  },
  {
+  "id": "guru-film",
+  "file": [
+   "guru-full.mp4.part0",
+   "guru-full.mp4.part1"
+  ],
+  "title": "I Tried Every Money Guru's Secret (I Have $100 Left)",
+  "description": "I gave a money guru's six secrets a fair try. I started with $3,000. I have $100 left. And the only rich person I met was my grandma.\n\n0:00 Meet Brock Moneyman\n0:28 Secret 1: Buy the course\n0:49 Secret 2: Wake up at 5 a.m.\n1:20 Secret 3: Passive income\n1:58 Secret 4: Day trading\n2:34 Secret 5: Be your own boss\n3:10 Secret 6: Seven streams of income\n3:41 The real secret\n4:23 Grandma is rich\n4:37 The boring method\n5:34 What I learned\n\nWhat's the worst money advice you've ever heard online? If it's bad enough, I'll try it in the next one.\n\nThis is a cartoon, not financial advice. Brock Moneyman is made up. The 7% a year is an assumption, before inflation, fees and taxes. Nobody can promise it.\n\nSources:\nWaking up early: https://www.rnz.co.nz/life/wellbeing/the-5am-myth-waking-early-won-t-make-you-more-successful\nDay trading in Brazil: https://econpapers.repec.org/RePEc:spa:wpaper:2019wpecon47\nIncome reports of 70 companies (FTC staff report): https://www.ftc.gov/system/files/ftc_gov/pdf/mlm-ids-report.pdf\nSeven streams of income: https://moneyguy.com/article/do-millionaires-really-have-7-streams-of-income/\nThe coaching company case: https://www.ftc.gov/enforcement/refunds/lurn-refunds\nFunds vs. the index: https://spglobal.com/spdji/en/research-insights/spiva\nJob switchers: https://careertipset.com/blog/job-switchers-vs-job-stayers-pay-growth\n\n#money #personalfinance #animation",
+  "tags": [
+   "money guru",
+   "get rich quick",
+   "passive income",
+   "day trading",
+   "mlm",
+   "index fund",
+   "personal finance",
+   "investing for beginners",
+   "funny animation",
+   "money myths"
+  ],
+  "category": "EDUCATION",
+  "at": "2027-01-03T16:00:00+01:00",
+  "comment": "Worst money advice you've ever heard online? If it's bad enough, I'll try it in the next one. I still have $100. 💸",
+  "thumb": "guru-thumb.jpg"
+ },
+ {
   "id": "v11",
   "file": "v11.mp4",
   "title": "The credit card myth that costs you money 💳",

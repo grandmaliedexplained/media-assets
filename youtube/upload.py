@@ -165,7 +165,26 @@ def main():
             d['tries'] = d.get('tries', 0) + 1
             print(f'::warning::{k} comment failed: {e}')
         save(done, f'YouTube: first comment for {k}')
+    try:
+        stats(auth)
+    except Stop as e:
+        print(f'::warning::stats failed: {e}')
     return bad
+
+
+def stats(auth):
+    """Print the public numbers of the public videos, so they can be read from the run's notes"""
+    ch = get(auth, 'channels', part='statistics,contentDetails', mine='true')['items'][0]
+    ids = list(existing(auth, ch['contentDetails']['relatedPlaylists']['uploads']).values())[:50]
+    rows = []
+    for i in get(auth, 'videos', part='snippet,statistics,status', id=','.join(ids)).get('items', []) if ids else []:
+        if i['status']['privacyStatus'] == 'public':
+            n = i['statistics']
+            rows.append(f"{i['snippet']['publishedAt'][:16]} | {i['snippet']['title']} | {n.get('viewCount', 0)} views, "
+                        f"{n.get('likeCount', 0)} likes, {n.get('commentCount', 0)} comments")
+    c = ch['statistics']
+    print('::notice title=stats::' + f"{c.get('subscriberCount')} subscribers, {c.get('viewCount')} views in total"
+          + ''.join('%0A' + r for r in sorted(rows, reverse=True)))
 
 
 if __name__ == '__main__':

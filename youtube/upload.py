@@ -29,7 +29,7 @@ def call(url, method='GET', data=None, headers=None, timeout=300):
             body = r.read()
             return (json.loads(body) if body[:1] in (b'{', b'[') else {}), r.headers
     except urllib.error.HTTPError as e:
-        raise Stop(f'{e.code} from {urllib.parse.urlsplit(url).path}: {e.read().decode(errors="replace")[:600]}')
+        raise Stop(f'{e.code} from {urllib.parse.urlsplit(url).path}: {" ".join(e.read().decode(errors="replace").split())[:900]}')
 
 
 def login():
@@ -140,8 +140,11 @@ def main():
         try:
             vid = upload(auth, v, at is None or at - now < timedelta(minutes=10))
         except (Stop, OSError) as e:
-            print(f'::error::{v["id"]} failed: {e}')
-            bad = 1
+            if 'uploadLimitExceeded' in str(e) or 'quotaExceeded' in str(e):
+                print(f'::warning::Daily YouTube limit reached at {v["id"]}, trying again next hour: {e}')
+            else:
+                print(f'::error::{v["id"]} failed: {e}')
+                bad = 1
             break
         count += 1
         done[v['id']] = {'video': vid, 'at': v.get('at') or now.isoformat(timespec='seconds')}

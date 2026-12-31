@@ -1,8 +1,8 @@
-name: YouTube comments (read only)
+name: YouTube comments
 on:
   push:
     branches: [main]
-    paths: ['youtube/comments.request']
+    paths: ['youtube/comments.request', 'youtube/replies.json']
   workflow_dispatch:
 permissions:
   contents: read

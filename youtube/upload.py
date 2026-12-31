@@ -97,10 +97,14 @@ def save(done, note):
     with open(f'{HERE}/done.json', 'w') as f:
         json.dump(done, f, indent=1, ensure_ascii=False)
         f.write('\n')
+    commit('done.json', note)
+
+
+def commit(name, note):
     if os.environ.get('GITHUB_ACTIONS') != 'true':
         return
     git = lambda *a: subprocess.run(['git', '-C', HERE, *a], check=True)
-    git('add', 'done.json')
+    git('add', name)
     git('-c', 'user.name=github-actions[bot]', '-c', 'user.email=41898282+github-actions[bot]@users.noreply.github.com',
         'commit', '-qm', note)
     for i in range(4):
@@ -108,7 +112,7 @@ def save(done, note):
             return
         time.sleep(2 ** i)
         git('pull', '-q', '--rebase')
-    raise Stop('Could not save done.json, so stopping before the next upload.')
+    raise Stop('Could not save progress, so stopping before the next upload.')
 
 
 def main():
@@ -150,6 +154,30 @@ def main():
         done[v['id']] = {'video': vid, 'at': v.get('at') or now.isoformat(timespec='seconds')}
         print(v['id'], '->', f'https://www.youtube.com/shorts/{vid}', v.get('at') or 'public now')
         save(done, f'YouTube: uploaded {v["id"]}')
+    for v in queue:
+        d = done.get(v['id'])
+        if not d or not v.get('at') or d['at'] == v['at']:
+            continue
+        new = datetime.fromisoformat(v['at'])
+        if new - datetime.now(timezone.utc) < timedelta(minutes=10):
+            print(f'::warning::{v["id"]} not moved: {v["at"]} is too soon')
+            continue
+        try:
+            info = get(auth, 'videos', part='status', id=d['video']).get('items')
+            if not info or info[0]['status']['privacyStatus'] != 'private':
+                print(f'::warning::{v["id"]} not moved: it is already public or gone')
+                continue
+            call(f'{API}/youtube/v3/videos?part=status', 'PUT', json.dumps({'id': d['video'], 'status': {
+                'privacyStatus': 'private', 'selfDeclaredMadeForKids': False,
+                'publishAt': new.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}}).encode(),
+                {**auth, 'Content-Type': 'application/json'})
+        except Stop as e:
+            print(f'::error::{v["id"]} could not be moved: {e}')
+            bad = 1
+            continue
+        print(f'{v["id"]} moved from {d["at"]} to {v["at"]}')
+        d['at'] = v['at']
+        save(done, f'YouTube: moved {v["id"]}')
     text = {v['id']: v.get('comment') for v in queue}
     for k, d in done.items():
         if 'comment' in d or not text.get(k) or datetime.fromisoformat(d['at']) > datetime.now(timezone.utc) or d.get('tries', 0) >= 3:
@@ -176,13 +204,19 @@ def stats(auth):
     """Print the public numbers of the public videos, so they can be read from the run's notes"""
     ch = get(auth, 'channels', part='statistics,contentDetails', mine='true')['items'][0]
     ids = list(existing(auth, ch['contentDetails']['relatedPlaylists']['uploads']).values())[:50]
-    rows = []
+    rows, table = [], []
     for i in get(auth, 'videos', part='snippet,statistics,status', id=','.join(ids)).get('items', []) if ids else []:
         if i['status']['privacyStatus'] == 'public':
             n = i['statistics']
+            table.append((i['id'], i['snippet']['publishedAt'], n.get('viewCount', 0), n.get('likeCount', 0), n.get('commentCount', 0)))
             rows.append(f"{i['snippet']['publishedAt'][:16]} | {i['snippet']['title']} | {n.get('viewCount', 0)} views, "
                         f"{n.get('likeCount', 0)} likes, {n.get('commentCount', 0)} comments")
     c = ch['statistics']
+    now = datetime.now(timezone.utc)
+    with open(f'{HERE}/history.csv', 'a') as f:  # time, video, published, views, likes, comments
+        for v in table:
+            f.write(','.join([now.strftime('%Y-%m-%dT%H:%MZ'), *map(str, v)]) + '\n')
+    commit('history.csv', 'YouTube: stats')
     print('::notice title=stats::' + f"{c.get('subscriberCount')} subscribers, {c.get('viewCount')} views in total"
           + ''.join('%0A' + r for r in sorted(rows, reverse=True)))
 

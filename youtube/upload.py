@@ -13,7 +13,7 @@ API = os.environ.get('YT_API', 'https://www.googleapis.com')
 TOKEN_URL = os.environ.get('YT_TOKEN_URL', 'https://oauth2.googleapis.com/token')
 RAW = os.environ.get('YT_RAW', 'https://raw.githubusercontent.com/grandmaliedexplained/media-assets/main/')
 CATEGORY = {'EDUCATION': '27', 'COMEDY': '23', 'ENTERTAINMENT': '24', 'FILM_ANIMATION': '1'}
-MAX_PER_RUN = 10
+MAX_PER_RUN = 30
 LATE = timedelta(hours=2)
 KEYS = ('YT_CLIENT_ID', 'YT_CLIENT_SECRET', 'YT_REFRESH_TOKEN')
 

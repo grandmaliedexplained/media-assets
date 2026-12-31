@@ -1,0 +1,27 @@
+name: YouTube comments (read only)
+on:
+  push:
+    branches: [main]
+    paths: ['youtube/comments.request']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: youtube-comments
+  cancel-in-progress: false
+jobs:
+  upload:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: youtube
+          filter: blob:none
+      - run: python3 youtube/comments.py
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}

@@ -345,7 +345,8 @@
   ],
   "category": "COMEDY",
   "at": "2027-01-04T03:00:00+01:00",
-  "comment": "Do you scan everything at self-checkout? Be honest. 🍌"
+  "comment": "Do you scan everything at self-checkout? Be honest. 🍌",
+  "hold": true
  },
  {
   "id": "v17",
@@ -425,7 +426,8 @@
   ],
   "category": "COMEDY",
   "at": "2027-01-05T14:30:00+01:00",
-  "comment": "How many alarms do you need to wake up? ⏰"
+  "comment": "How many alarms do you need to wake up? ⏰",
+  "hold": true
  },
  {
   "id": "awake-06",
@@ -441,6 +443,7 @@
   ],
   "category": "COMEDY",
   "at": "2027-01-05T21:30:00+01:00",
-  "comment": "Would you go with the aliens? 👽"
+  "comment": "Would you go with the aliens? 👽",
+  "hold": true
  }
 ]

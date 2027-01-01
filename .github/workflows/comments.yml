@@ -20,7 +20,7 @@ jobs:
           ref: main
           sparse-checkout: youtube
           filter: blob:none
-      - run: python3 youtube/comments.py
+      - run: python3 youtube/comments.py && python3 youtube/diag.py
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}

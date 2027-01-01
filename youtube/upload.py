@@ -170,8 +170,8 @@ def main():
                 print(f'::warning::{v["id"]} not moved: it is already public or gone')
                 continue
             call(f'{API}/youtube/v3/videos?part=status', 'PUT', json.dumps({'id': d['video'], 'status': {
-                'privacyStatus': 'private', 'selfDeclaredMadeForKids': False,
-                'publishAt': new.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}}).encode(),
+                'privacyStatus': 'private', 'selfDeclaredMadeForKids': False, 'embeddable': True, 'publicStatsViewable': True,
+                'license': 'youtube', 'publishAt': new.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}}).encode(),
                 {**auth, 'Content-Type': 'application/json'})
         except Stop as e:
             print(f'::error::{v["id"]} could not be moved: {e}')
@@ -222,12 +222,18 @@ def stats(auth):
     ch = get(auth, 'channels', part='statistics,contentDetails', mine='true')['items'][0]
     ids = list(existing(auth, ch['contentDetails']['relatedPlaylists']['uploads']).values())[:50]
     rows, table = [], []
-    for i in get(auth, 'videos', part='snippet,statistics,status,contentDetails,processingDetails', id=','.join(ids)).get('items', []) if ids else []:
+    for i in get(auth, 'videos', part='status', id=','.join(ids)).get('items', []) if ids else []:
+        st = i['status']  # an update that leaves these out switches them off, so put them back
+        if st.get('embeddable') and st.get('publicStatsViewable'):
+            continue
+        body = {k: st[k] for k in ('privacyStatus', 'publishAt', 'selfDeclaredMadeForKids') if k in st}
+        body.update(embeddable=True, publicStatsViewable=True, license='youtube')
+        call(f'{API}/youtube/v3/videos?part=status', 'PUT', json.dumps({'id': i['id'], 'status': body}).encode(),
+             {**auth, 'Content-Type': 'application/json'})
+        print(f'::notice title=repaired::{i["id"]} embedding and public stats back on, {body["privacyStatus"]} {body.get("publishAt", "")}')
+    for i in get(auth, 'videos', part='snippet,statistics,status', id=','.join(ids)).get('items', []) if ids else []:
         if i['status']['privacyStatus'] == 'public':
             n = i['statistics']
-            if n.get('viewCount', '0') == '0':  # help find out why a public video gets nothing
-                print('::notice title=no views::' + json.dumps({'title': i['snippet']['title'], 'status': i['status'], 'details': i['contentDetails'],
-                      'processing': i.get('processingDetails'), 'live': i['snippet'].get('liveBroadcastContent')}))
             table.append((i['id'], i['snippet']['publishedAt'], n.get('viewCount', 0), n.get('likeCount', 0), n.get('commentCount', 0)))
             rows.append(f"{i['snippet']['publishedAt'][:16]} | {i['snippet']['title']} | {n.get('viewCount', 0)} views, "
                         f"{n.get('likeCount', 0)} likes, {n.get('commentCount', 0)} comments")

@@ -17,6 +17,23 @@
   "hold": false
  },
  {
+  "id": "v24",
+  "file": "v24.mp4",
+  "title": "Your New Year's resolution is already dying 🎆",
+  "description": "People have been breaking New Year promises for 4,000 years. The Babylonians at least had angry gods to worry about. 🎆\n\nWhat's your resolution? I give it a week. 👇\n\n#newyear #resolutions #history #didyouknow #voxel",
+  "tags": [
+   "new year",
+   "new years resolution",
+   "babylonians",
+   "history facts",
+   "new year 2027",
+   "funny animation"
+  ],
+  "category": "EDUCATION",
+  "at": null,
+  "comment": "What's your resolution? I give it a week. 🎆 Source: History.com."
+ },
+ {
   "id": "v09",
   "file": "v09.mp4",
   "title": "Your stomach isn't hungry. It's cleaning. 🧹",
@@ -126,24 +143,40 @@
    "brain"
   ],
   "category": "EDUCATION",
-  "at": "2027-01-01T21:00:00+01:00",
+  "at": "2027-01-02T02:00:00+01:00",
   "comment": "How many scratches? Your nose counts. 🐜 Look up: contagious itch, Niemeier & Gieler."
  },
  {
-  "id": "awake-02",
-  "file": "awake-02.mp4",
-  "title": "80 hours without sleep: the wedding 💍",
-  "description": "Hour 80 without sleep. I gave a beautiful speech. 💍\n\nWhat food would you actually marry? 👇\n\n#nosleep #animation #comedy #3danimation #funny",
+  "id": "v11",
+  "file": "v11.mp4",
+  "title": "The credit card myth that costs you money 💳",
+  "description": "Carrying a balance doesn't help your credit score. It helps the bank. 💳\n\nWhat's the worst money advice you ever got? 👇\n\n#creditscore #moneytips #personalfinance #didyouknow #animation",
   "tags": [
-   "no sleep",
-   "sleep deprived",
-   "funny animation",
-   "3d animation",
-   "awake too long"
+   "credit score",
+   "credit card myth",
+   "carry a balance",
+   "personal finance",
+   "money myths"
   ],
-  "category": "COMEDY",
-  "at": "2027-01-02T00:30:00+01:00",
-  "comment": "What food would you actually marry? 🍔"
+  "category": "EDUCATION",
+  "at": "2027-01-02T16:00:00+01:00",
+  "comment": "Worst money advice you ever got? Grandma's is hard to beat. 🩴 Source: CFPB. Cartoon, not financial advice."
+ },
+ {
+  "id": "v16",
+  "file": "v16.mp4",
+  "title": "The red stuff in your steak isn't blood 🥩",
+  "description": "That red juice has a name, and it isn't blood. 🥩\n\nHow do you eat your steak: rare, medium or shoe? 👇\n\n#steak #foodfacts #didyouknow #science #claymation",
+  "tags": [
+   "steak",
+   "myoglobin",
+   "rare steak",
+   "food science",
+   "claymation"
+  ],
+  "category": "EDUCATION",
+  "at": "2027-01-02T22:30:00+01:00",
+  "comment": "Rare, medium, or shoe? Choose carefully. 🥩"
  },
  {
   "id": "v02",
@@ -158,25 +191,8 @@
    "why are plane windows round"
   ],
   "category": "EDUCATION",
-  "at": "2027-01-02T04:00:00+01:00",
+  "at": "2027-01-03T04:00:00+01:00",
   "comment": "Window or aisle? Wrong answers will be judged by Grandma. 🩴 Look up: de Havilland Comet, 1954."
- },
- {
-  "id": "v24",
-  "file": "v24.mp4",
-  "title": "Your New Year's resolution is already dying 🎆",
-  "description": "People have been breaking New Year promises for 4,000 years. The Babylonians at least had angry gods to worry about. 🎆\n\nWhat's your resolution? I give it a week. 👇\n\n#newyear #resolutions #history #didyouknow #voxel",
-  "tags": [
-   "new year",
-   "new years resolution",
-   "babylonians",
-   "history facts",
-   "new year 2027",
-   "funny animation"
-  ],
-  "category": "EDUCATION",
-  "at": null,
-  "comment": "What's your resolution? I give it a week. 🎆 Source: History.com."
  },
  {
   "id": "guru-film",
@@ -204,68 +220,20 @@
   "thumb": "guru-thumb.jpg"
  },
  {
-  "id": "v11",
-  "file": "v11.mp4",
-  "title": "The credit card myth that costs you money 💳",
-  "description": "Carrying a balance doesn't help your credit score. It helps the bank. 💳\n\nWhat's the worst money advice you ever got? 👇\n\n#creditscore #moneytips #personalfinance #didyouknow #animation",
+  "id": "v18",
+  "file": "v18.mp4",
+  "title": "What if you took off your helmet in space? 🚀",
+  "description": "You wouldn't explode. You wouldn't freeze right away. It's weirder. 🚀\n\nWould you go to space for free? Yes or no? 👇\n\n#space #nasa #science #didyouknow #synthwave",
   "tags": [
-   "credit score",
-   "credit card myth",
-   "carry a balance",
-   "personal finance",
-   "money myths"
+   "space",
+   "no spacesuit",
+   "vacuum of space",
+   "nasa",
+   "what if"
   ],
   "category": "EDUCATION",
-  "at": "2027-01-02T16:00:00+01:00",
-  "comment": "Worst money advice you ever got? Grandma's is hard to beat. 🩴 Source: CFPB. Cartoon, not financial advice."
- },
- {
-  "id": "v06",
-  "file": "v06.mp4",
-  "title": "Why your fingers wrinkle in water 🛁",
-  "description": "It's not just your skin soaking up water. Your nerves do it on purpose. 🖐️\n\nTeam GRIP or team BULLSHIT? 👇\n\n#science #humanbody #didyouknow #biology #animation",
-  "tags": [
-   "wrinkled fingers",
-   "pruney fingers",
-   "human body",
-   "nervous system",
-   "science"
-  ],
-  "category": "EDUCATION",
-  "at": "2027-01-02T19:00:00+01:00",
-  "comment": "Scientists still argue about this one. Are you team grip or team bullshit? 🛞"
- },
- {
-  "id": "v16",
-  "file": "v16.mp4",
-  "title": "The red stuff in your steak isn't blood 🥩",
-  "description": "That red juice has a name, and it isn't blood. 🥩\n\nHow do you eat your steak: rare, medium or shoe? 👇\n\n#steak #foodfacts #didyouknow #science #claymation",
-  "tags": [
-   "steak",
-   "myoglobin",
-   "rare steak",
-   "food science",
-   "claymation"
-  ],
-  "category": "EDUCATION",
-  "at": "2027-01-02T22:30:00+01:00",
-  "comment": "Rare, medium, or shoe? Choose carefully. 🥩"
- },
- {
-  "id": "awake-03",
-  "file": "awake-03.mp4",
-  "title": "90 hours without sleep: the dragon 🐉",
-  "description": "Hour 90 without sleep. There's a dragon in my house. 🐉\n\nDragon or vacuum? 👇\n\n#nosleep #animation #comedy #3danimation #funny",
-  "tags": [
-   "no sleep",
-   "sleep deprived",
-   "funny animation",
-   "3d animation",
-   "awake too long"
-  ],
-  "category": "COMEDY",
-  "at": "2027-01-03T01:30:00+01:00",
-  "comment": "Dragon or vacuum? Be honest. 🐉"
+  "at": "2027-01-03T20:30:00+01:00",
+  "comment": "Free trip to space. You going? Yes or no. 🚀 Source: Scientific American."
  },
  {
   "id": "v14",
@@ -280,56 +248,8 @@
    "morse code"
   ],
   "category": "EDUCATION",
-  "at": "2027-01-03T13:00:00+01:00",
+  "at": "2027-01-04T01:30:00+01:00",
   "comment": "How many fingers do you type with? Two is a valid answer. ⌨️ Source: Smithsonian Magazine."
- },
- {
-  "id": "v18",
-  "file": "v18.mp4",
-  "title": "What if you took off your helmet in space? 🚀",
-  "description": "You wouldn't explode. You wouldn't freeze right away. It's weirder. 🚀\n\nWould you go to space for free? Yes or no? 👇\n\n#space #nasa #science #didyouknow #synthwave",
-  "tags": [
-   "space",
-   "no spacesuit",
-   "vacuum of space",
-   "nasa",
-   "what if"
-  ],
-  "category": "EDUCATION",
-  "at": "2027-01-03T18:00:00+01:00",
-  "comment": "Free trip to space. You going? Yes or no. 🚀 Source: Scientific American."
- },
- {
-  "id": "v12",
-  "file": "v12.mp4",
-  "title": "Why everything costs $9.99 🏷️",
-  "description": "One cent is all it takes to fool your brain. 🏷️\n\nWhat's the dumbest thing you bought on sale? 👇\n\n#marketing #psychology #business #didyouknow #80s",
-  "tags": [
-   "pricing psychology",
-   "left digit effect",
-   "marketing",
-   "9.99",
-   "consumer psychology"
-  ],
-  "category": "EDUCATION",
-  "at": "2027-01-03T20:30:00+01:00",
-  "comment": "What's the dumbest thing you ever bought on sale? 🏷️ Source: Thomas & Morwitz, Journal of Consumer Research (2005)."
- },
- {
-  "id": "v20",
-  "file": "v20.mp4",
-  "title": "Why golf balls have dimples ⛳",
-  "description": "A smooth golf ball only goes about half as far. ⛳\n\nSettle it: is golf a real sport or not? 👇\n\n#golf #physics #sports #didyouknow #3danimation",
-  "tags": [
-   "golf",
-   "golf ball dimples",
-   "physics",
-   "aerodynamics",
-   "sports science"
-  ],
-  "category": "EDUCATION",
-  "at": "2027-01-04T00:00:00+01:00",
-  "comment": "Golf: real sport or a long walk with rules? ⛳ Source: Scientific American."
  },
  {
   "id": "awake-04",
@@ -349,36 +269,20 @@
   "hold": true
  },
  {
-  "id": "v17",
-  "file": "v17.mp4",
-  "title": "It's illegal to keep just one guinea pig here 🐹",
-  "description": "Yes, you can rent a guinea pig in Switzerland. There's a reason. 🐹\n\nWhat law should every country copy? 👇\n\n#guineapig #switzerland #weirdlaws #didyouknow #animation",
+  "id": "v15",
+  "file": "v15.mp4",
+  "title": "10,000 steps a day was a marketing trick 👟",
+  "description": "That number came from an ad, not a doctor. 👟\n\nHow many steps did you do today? Be honest. 👇\n\n#10000steps #fitness #health #didyouknow #3danimation",
   "tags": [
-   "guinea pig",
-   "switzerland",
-   "weird laws",
-   "animal welfare",
-   "rent a guinea pig"
+   "10000 steps",
+   "walking",
+   "pedometer",
+   "fitness myths",
+   "health"
   ],
   "category": "EDUCATION",
   "at": "2027-01-04T15:00:00+01:00",
-  "comment": "What law should every country copy? 🐹 Source: SWI swissinfo.ch."
- },
- {
-  "id": "v19",
-  "file": "v19.mp4",
-  "title": "Why stores make you forget what you came for 🛋️",
-  "description": "You went in for one candle. The building had other plans. 🛋️\n\nWhat did you go in for, and what did you buy? 👇\n\n#psychology #shopping #business #didyouknow #gaming",
-  "tags": [
-   "gruen effect",
-   "gruen transfer",
-   "shopping psychology",
-   "store layout",
-   "impulse buying"
-  ],
-  "category": "EDUCATION",
-  "at": "2027-01-04T19:30:00+01:00",
-  "comment": "What did you go in for, and what did you come out with? 🛋️ Look up: the Gruen transfer."
+  "comment": "How many steps today? Be honest. 👟 Source: Harvard Health. Cartoon, not medical advice."
  },
  {
   "id": "v13",
@@ -393,24 +297,24 @@
    "save money"
   ],
   "category": "EDUCATION",
-  "at": "2027-01-04T23:30:00+01:00",
+  "at": "2027-01-04T23:00:00+01:00",
   "comment": "What color is your car? Red owners, you're innocent. 🚗 Sources: Progressive, Experian."
  },
  {
-  "id": "v15",
-  "file": "v15.mp4",
-  "title": "10,000 steps a day was a marketing trick 👟",
-  "description": "That number came from an ad, not a doctor. 👟\n\nHow many steps did you do today? Be honest. 👇\n\n#10000steps #fitness #health #didyouknow #3danimation",
+  "id": "v12",
+  "file": "v12.mp4",
+  "title": "Why everything costs $9.99 🏷️",
+  "description": "One cent is all it takes to fool your brain. 🏷️\n\nWhat's the dumbest thing you bought on sale? 👇\n\n#marketing #psychology #business #didyouknow #80s",
   "tags": [
-   "10000 steps",
-   "walking",
-   "pedometer",
-   "fitness myths",
-   "health"
+   "pricing psychology",
+   "left digit effect",
+   "marketing",
+   "9.99",
+   "consumer psychology"
   ],
   "category": "EDUCATION",
   "at": "2027-01-05T02:30:00+01:00",
-  "comment": "How many steps today? Be honest. 👟 Source: Harvard Health. Cartoon, not medical advice."
+  "comment": "What's the dumbest thing you ever bought on sale? 🏷️ Source: Thomas & Morwitz, Journal of Consumer Research (2005)."
  },
  {
   "id": "awake-05",
@@ -430,6 +334,38 @@
   "hold": true
  },
  {
+  "id": "v06",
+  "file": "v06.mp4",
+  "title": "Why your fingers wrinkle in water 🛁",
+  "description": "It's not just your skin soaking up water. Your nerves do it on purpose. 🖐️\n\nTeam GRIP or team BULLSHIT? 👇\n\n#science #humanbody #didyouknow #biology #animation",
+  "tags": [
+   "wrinkled fingers",
+   "pruney fingers",
+   "human body",
+   "nervous system",
+   "science"
+  ],
+  "category": "EDUCATION",
+  "at": "2027-01-05T17:30:00+01:00",
+  "comment": "Scientists still argue about this one. Are you team grip or team bullshit? 🛞"
+ },
+ {
+  "id": "v17",
+  "file": "v17.mp4",
+  "title": "It's illegal to keep just one guinea pig here 🐹",
+  "description": "Yes, you can rent a guinea pig in Switzerland. There's a reason. 🐹\n\nWhat law should every country copy? 👇\n\n#guineapig #switzerland #weirdlaws #didyouknow #animation",
+  "tags": [
+   "guinea pig",
+   "switzerland",
+   "weird laws",
+   "animal welfare",
+   "rent a guinea pig"
+  ],
+  "category": "EDUCATION",
+  "at": "2027-01-05T21:30:00+01:00",
+  "comment": "What law should every country copy? 🐹 Source: SWI swissinfo.ch."
+ },
+ {
   "id": "awake-06",
   "file": "awake-06.mp4",
   "title": "110 hours without sleep: abducted by aliens 👽",
@@ -445,5 +381,69 @@
   "at": "2027-01-05T21:30:00+01:00",
   "comment": "Would you go with the aliens? 👽",
   "hold": true
+ },
+ {
+  "id": "v20",
+  "file": "v20.mp4",
+  "title": "Why golf balls have dimples ⛳",
+  "description": "A smooth golf ball only goes about half as far. ⛳\n\nSettle it: is golf a real sport or not? 👇\n\n#golf #physics #sports #didyouknow #3danimation",
+  "tags": [
+   "golf",
+   "golf ball dimples",
+   "physics",
+   "aerodynamics",
+   "sports science"
+  ],
+  "category": "EDUCATION",
+  "at": "2027-01-06T13:00:00+01:00",
+  "comment": "Golf: real sport or a long walk with rules? ⛳ Source: Scientific American."
+ },
+ {
+  "id": "v19",
+  "file": "v19.mp4",
+  "title": "Why stores make you forget what you came for 🛋️",
+  "description": "You went in for one candle. The building had other plans. 🛋️\n\nWhat did you go in for, and what did you buy? 👇\n\n#psychology #shopping #business #didyouknow #gaming",
+  "tags": [
+   "gruen effect",
+   "gruen transfer",
+   "shopping psychology",
+   "store layout",
+   "impulse buying"
+  ],
+  "category": "EDUCATION",
+  "at": "2027-01-06T18:00:00+01:00",
+  "comment": "What did you go in for, and what did you come out with? 🛋️ Look up: the Gruen transfer."
+ },
+ {
+  "id": "awake-02",
+  "file": "awake-02.mp4",
+  "title": "80 hours without sleep: the wedding 💍",
+  "description": "Hour 80 without sleep. I gave a beautiful speech. 💍\n\nWhat food would you actually marry? 👇\n\n#nosleep #animation #comedy #3danimation #funny",
+  "tags": [
+   "no sleep",
+   "sleep deprived",
+   "funny animation",
+   "3d animation",
+   "awake too long"
+  ],
+  "category": "COMEDY",
+  "at": "2027-01-06T22:30:00+01:00",
+  "comment": "What food would you actually marry? 🍔"
+ },
+ {
+  "id": "awake-03",
+  "file": "awake-03.mp4",
+  "title": "90 hours without sleep: the dragon 🐉",
+  "description": "Hour 90 without sleep. There's a dragon in my house. 🐉\n\nDragon or vacuum? 👇\n\n#nosleep #animation #comedy #3danimation #funny",
+  "tags": [
+   "no sleep",
+   "sleep deprived",
+   "funny animation",
+   "3d animation",
+   "awake too long"
+  ],
+  "category": "COMEDY",
+  "at": "2027-01-07T02:00:00+01:00",
+  "comment": "Dragon or vacuum? Be honest. 🐉"
  }
 ]

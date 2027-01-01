@@ -222,9 +222,12 @@ def stats(auth):
     ch = get(auth, 'channels', part='statistics,contentDetails', mine='true')['items'][0]
     ids = list(existing(auth, ch['contentDetails']['relatedPlaylists']['uploads']).values())[:50]
     rows, table = [], []
-    for i in get(auth, 'videos', part='snippet,statistics,status', id=','.join(ids)).get('items', []) if ids else []:
+    for i in get(auth, 'videos', part='snippet,statistics,status,contentDetails,processingDetails', id=','.join(ids)).get('items', []) if ids else []:
         if i['status']['privacyStatus'] == 'public':
             n = i['statistics']
+            if n.get('viewCount', '0') == '0':  # help find out why a public video gets nothing
+                print('::notice title=no views::' + json.dumps({'title': i['snippet']['title'], 'status': i['status'], 'details': i['contentDetails'],
+                      'processing': i.get('processingDetails'), 'live': i['snippet'].get('liveBroadcastContent')}))
             table.append((i['id'], i['snippet']['publishedAt'], n.get('viewCount', 0), n.get('likeCount', 0), n.get('commentCount', 0)))
             rows.append(f"{i['snippet']['publishedAt'][:16]} | {i['snippet']['title']} | {n.get('viewCount', 0)} views, "
                         f"{n.get('likeCount', 0)} likes, {n.get('commentCount', 0)} comments")

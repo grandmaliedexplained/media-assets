@@ -269,20 +269,21 @@
   "hold": true
  },
  {
-  "id": "v15",
-  "file": "v15.mp4",
-  "title": "10,000 steps a day was a marketing trick 👟",
-  "description": "That number came from an ad, not a doctor. 👟\n\nHow many steps did you do today? Be honest. 👇\n\n#10000steps #fitness #health #didyouknow #3danimation",
+  "id": "rhythm-01",
+  "file": "rhythm-01.mp4",
+  "title": "Keep up with Grandma! 🥿 Mountain King (impossible)",
+  "description": "Tap your toes on every beat. It starts easy. It does not stay easy. 🥿\n\n84 taps. How many did you miss? Be honest. 👇\n\n#rhythmgame #challenge #pixelart #classicalmusic #grandma",
   "tags": [
-   "10000 steps",
-   "walking",
-   "pedometer",
-   "fitness myths",
-   "health"
+   "rhythm game",
+   "toe tap challenge",
+   "mountain king",
+   "grieg",
+   "pixel art",
+   "beat challenge"
   ],
-  "category": "EDUCATION",
-  "at": "2027-01-04T15:00:00+01:00",
-  "comment": "How many steps today? Be honest. 👟 Source: Harvard Health. Cartoon, not medical advice."
+  "category": "ENTERTAINMENT",
+  "at": "2027-01-04T16:00:00+01:00",
+  "comment": "84 taps. What's your score? Grandma is counting. 🥿"
  },
  {
   "id": "v13",
@@ -301,20 +302,20 @@
   "comment": "What color is your car? Red owners, you're innocent. 🚗 Sources: Progressive, Experian."
  },
  {
-  "id": "v12",
-  "file": "v12.mp4",
-  "title": "Why everything costs $9.99 🏷️",
-  "description": "One cent is all it takes to fool your brain. 🏷️\n\nWhat's the dumbest thing you bought on sale? 👇\n\n#marketing #psychology #business #didyouknow #80s",
+  "id": "v15",
+  "file": "v15.mp4",
+  "title": "10,000 steps a day was a marketing trick 👟",
+  "description": "That number came from an ad, not a doctor. 👟\n\nHow many steps did you do today? Be honest. 👇\n\n#10000steps #fitness #health #didyouknow #3danimation",
   "tags": [
-   "pricing psychology",
-   "left digit effect",
-   "marketing",
-   "9.99",
-   "consumer psychology"
+   "10000 steps",
+   "walking",
+   "pedometer",
+   "fitness myths",
+   "health"
   ],
   "category": "EDUCATION",
   "at": "2027-01-05T02:30:00+01:00",
-  "comment": "What's the dumbest thing you ever bought on sale? 🏷️ Source: Thomas & Morwitz, Journal of Consumer Research (2005)."
+  "comment": "How many steps today? Be honest. 👟 Source: Harvard Health. Cartoon, not medical advice."
  },
  {
   "id": "awake-05",
@@ -334,6 +335,23 @@
   "hold": true
  },
  {
+  "id": "rhythm-02",
+  "file": "rhythm-02.mp4",
+  "title": "Can your toes keep up? 💃 Can-Can challenge",
+  "description": "Grandma used to be a dancer. Your toes are about to find out. 💃\n\n79 taps. How many did you miss? 👇\n\n#rhythmgame #challenge #cancan #pixelart #grandma",
+  "tags": [
+   "rhythm game",
+   "toe tap challenge",
+   "can can",
+   "offenbach",
+   "pixel art",
+   "beat challenge"
+  ],
+  "category": "ENTERTAINMENT",
+  "at": "2027-01-05T18:00:00+01:00",
+  "comment": "79 taps. Left foot or right foot: which one gave up first? 💃"
+ },
+ {
   "id": "v06",
   "file": "v06.mp4",
   "title": "Why your fingers wrinkle in water 🛁",
@@ -346,24 +364,8 @@
    "science"
   ],
   "category": "EDUCATION",
-  "at": "2027-01-05T17:30:00+01:00",
-  "comment": "Scientists still argue about this one. Are you team grip or team bullshit? 🛞"
- },
- {
-  "id": "v17",
-  "file": "v17.mp4",
-  "title": "It's illegal to keep just one guinea pig here 🐹",
-  "description": "Yes, you can rent a guinea pig in Switzerland. There's a reason. 🐹\n\nWhat law should every country copy? 👇\n\n#guineapig #switzerland #weirdlaws #didyouknow #animation",
-  "tags": [
-   "guinea pig",
-   "switzerland",
-   "weird laws",
-   "animal welfare",
-   "rent a guinea pig"
-  ],
-  "category": "EDUCATION",
   "at": "2027-01-05T21:30:00+01:00",
-  "comment": "What law should every country copy? 🐹 Source: SWI swissinfo.ch."
+  "comment": "Scientists still argue about this one. Are you team grip or team bullshit? 🛞"
  },
  {
   "id": "awake-06",
@@ -383,6 +385,72 @@
   "hold": true
  },
  {
+  "id": "v12",
+  "file": "v12.mp4",
+  "title": "Why everything costs $9.99 🏷️",
+  "description": "One cent is all it takes to fool your brain. 🏷️\n\nWhat's the dumbest thing you bought on sale? 👇\n\n#marketing #psychology #business #didyouknow #80s",
+  "tags": [
+   "pricing psychology",
+   "left digit effect",
+   "marketing",
+   "9.99",
+   "consumer psychology"
+  ],
+  "category": "EDUCATION",
+  "at": "2027-01-06T13:00:00+01:00",
+  "comment": "What's the dumbest thing you ever bought on sale? 🏷️ Source: Thomas & Morwitz, Journal of Consumer Research (2005)."
+ },
+ {
+  "id": "rhythm-03",
+  "file": "rhythm-03.mp4",
+  "title": "Tap your toes: Mozart edition 🎹 (impossible)",
+  "description": "Grandma played this when she was four. What's your excuse? 🎹\n\n90 taps. How many did you miss? 👇\n\n#rhythmgame #challenge #mozart #pixelart #grandma",
+  "tags": [
+   "rhythm game",
+   "toe tap challenge",
+   "turkish march",
+   "mozart",
+   "pixel art",
+   "beat challenge"
+  ],
+  "category": "ENTERTAINMENT",
+  "at": "2027-01-06T20:00:00+01:00",
+  "comment": "90 taps. Which level did you quit on? 🎹"
+ },
+ {
+  "id": "v17",
+  "file": "v17.mp4",
+  "title": "It's illegal to keep just one guinea pig here 🐹",
+  "description": "Yes, you can rent a guinea pig in Switzerland. There's a reason. 🐹\n\nWhat law should every country copy? 👇\n\n#guineapig #switzerland #weirdlaws #didyouknow #animation",
+  "tags": [
+   "guinea pig",
+   "switzerland",
+   "weird laws",
+   "animal welfare",
+   "rent a guinea pig"
+  ],
+  "category": "EDUCATION",
+  "at": "2027-01-07T02:00:00+01:00",
+  "comment": "What law should every country copy? 🐹 Source: SWI swissinfo.ch."
+ },
+ {
+  "id": "rhythm-04",
+  "file": "rhythm-04.mp4",
+  "title": "Ode to Joy, but there is no joy 🚀 Beat challenge",
+  "description": "Tap your toes on every beat. In space, nobody can hear you miss. 🚀\n\n80 taps. How many did you get? 👇\n\n#rhythmgame #challenge #beethoven #pixelart #grandma",
+  "tags": [
+   "rhythm game",
+   "toe tap challenge",
+   "ode to joy",
+   "beethoven",
+   "pixel art",
+   "beat challenge"
+  ],
+  "category": "ENTERTAINMENT",
+  "at": "2027-01-07T17:00:00+01:00",
+  "comment": "80 taps. Anyone got past VERY HARD? 🚀"
+ },
+ {
   "id": "v20",
   "file": "v20.mp4",
   "title": "Why golf balls have dimples ⛳",
@@ -395,7 +463,7 @@
    "sports science"
   ],
   "category": "EDUCATION",
-  "at": "2027-01-06T13:00:00+01:00",
+  "at": "2027-01-08T15:30:00+01:00",
   "comment": "Golf: real sport or a long walk with rules? ⛳ Source: Scientific American."
  },
  {
@@ -411,7 +479,7 @@
    "impulse buying"
   ],
   "category": "EDUCATION",
-  "at": "2027-01-06T18:00:00+01:00",
+  "at": "2027-01-08T21:00:00+01:00",
   "comment": "What did you go in for, and what did you come out with? 🛋️ Look up: the Gruen transfer."
  },
  {
@@ -427,7 +495,7 @@
    "awake too long"
   ],
   "category": "COMEDY",
-  "at": "2027-01-06T22:30:00+01:00",
+  "at": "2027-01-09T02:30:00+01:00",
   "comment": "What food would you actually marry? 🍔"
  },
  {
@@ -443,7 +511,7 @@
    "awake too long"
   ],
   "category": "COMEDY",
-  "at": "2027-01-07T02:00:00+01:00",
+  "at": "2027-01-09T19:00:00+01:00",
   "comment": "Dragon or vacuum? Be honest. 🐉"
  }
 ]
